@@ -1,0 +1,11 @@
+Complaint,Category,Sentiment,Priority,Response
+"Delivery is very late, I am very angry",Delivery,Negative,High,Sorry for the delay. We are checking your delivery status. Your complaint is marked as high priority.
+"Payment deducted but recharge not done, please refund urgently",Billing,Neutral,Low,Sorry for the payment issue. We will check and process the refund if needed.
+"Thank you, delivery was very good and fast",Delivery,Positive,Low,Thank you for your positive feedback. We are happy to serve you.
+"App is not working, it shows error again and again",Technical,Negative,Medium,Sorry for the technical issue. Our team is working to fix it.
+"I forgot my password, unable to login to my account",Account,Negative,Medium,Sorry for the account issue. We will help you recover your account.
+"Bill amount is wrong, worst service",Billing,Negative,High,Sorry for the payment issue. We will check and process the refund if needed. Your complaint is marked as high priority.
+What is my order status?,Delivery,Neutral,Low,Sorry for the delay. We are checking your delivery status.
+"Excellent support, I am very happy",Technical,Positive,Low,Thank you for your positive feedback. We are happy to serve you.
+"Parcel damaged, very bad experience",Delivery,Negative,Medium,Sorry for the delay. We are checking your delivery status.
+Login page is slow and not loading,Technical,Negative,Medium,Sorry for the technical issue. Our team is working to fix it.
