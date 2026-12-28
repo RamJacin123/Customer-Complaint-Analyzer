@@ -1,0 +1,11 @@
+id,name,category,sentiment,priority
+1,Arun,Billing,Neutral,Low
+2,Priya,Technical,Negative,Medium
+3,Kumar,Delivery,Negative,High
+4,Sneha,Service,Positive,Low
+5,Rahul,Technical,Negative,Medium
+6,Divya,Account,Neutral,Low
+7,Vijay,Service,Negative,High
+8,Anitha,Delivery,Positive,Medium
+9,Karthik,Billing,Negative,Low
+10,Meena,Technical,Negative,Medium
